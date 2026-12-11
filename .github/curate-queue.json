@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Privacy & Security",
+    "name": "Facebook Container",
+    "line": "- **[Facebook Container](https://github.com/mozilla/contain-facebook)** - Official Mozilla add-on that isolates Facebook into its own container to limit cross-site tracking. ([Source](https://github.com/mozilla/contain-facebook))"
+  },
+  {
+    "category": "Tabs & Sidebar",
+    "name": "Auto Tab Discard",
+    "line": "- **[Auto Tab Discard](https://github.com/rNeomy/auto-tab-discard)** - Reduces memory usage by automatically suspending inactive tabs using Firefox's native discard API. ([Source](https://github.com/rNeomy/auto-tab-discard))"
+  },
+  {
+    "category": "Productivity & Navigation",
+    "name": "Gesturefy",
+    "line": "- **[Gesturefy](https://github.com/Robbendebiene/Gesturefy)** - Customizable mouse gesture extension built specifically for Firefox. ([Source](https://github.com/Robbendebiene/Gesturefy))"
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "Cookie AutoDelete",
+    "line": "- **[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete)** - Automatically deletes unused cookies when tabs close while keeping whitelisted sites signed in. ([Source](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete))"
+  },
+  {
+    "category": "Video & Media",
+    "name": "Improve YouTube!",
+    "line": "- **[Improve YouTube!](https://github.com/code-charity/youtube)** - Open-source YouTube customization add-on with theater mode, player controls, and distraction hiding. ([Source](https://github.com/code-charity/youtube))"
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "LibRedirect",
+    "line": "- **[LibRedirect](https://github.com/libredirect/browser_extension)** - Open-source add-on that redirects popular sites to privacy-friendly alternative frontends. ([Source](https://github.com/libredirect/browser_extension))"
+  },
+  {
+    "category": "Developer Tools",
+    "name": "User-Agent Switcher and Manager",
+    "line": "- **[User-Agent Switcher and Manager](https://github.com/ray-lothian/UserAgent-Switcher)** - Open-source add-on to spoof browser User-Agent strings per tab or domain. ([Source](https://github.com/ray-lothian/UserAgent-Switcher))"
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "LocalCDN",
+    "line": "- **[LocalCDN](https://codeberg.org/nobody/LocalCDN)** - Emulates remote frameworks locally to prevent CDN tracking and speed up page loads. ([Source](https://codeberg.org/nobody/LocalCDN))"
+  },
+  {
+    "category": "Productivity & Navigation",
+    "name": "Redirector",
+    "line": "- **[Redirector](https://github.com/einaregilsson/Redirector)** - Automatically redirect URLs based on custom wildcard or regular expression rules. ([Source](https://github.com/einaregilsson/Redirector))"
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "Skip Redirect",
+    "line": "- **[Skip Redirect](https://github.com/sblask/webextension-skip-redirect)** - Automatically skips intermediary redirect pages to go straight to the destination URL. ([Source](https://github.com/sblask/webextension-skip-redirect))"
+  },
+  {
+    "category": "Video & Media",
+    "name": "Video Speed Controller",
+    "line": "- **[Video Speed Controller](https://github.com/igrigorik/videospeed)** - Classic open-source HTML5 video playback speed shortcuts. ([Source](https://github.com/igrigorik/videospeed))"
+  },
+  {
+    "category": "Developer Tools",
+    "name": "Web Developer",
+    "line": "- **[Web Developer](https://chrispederick.com/work/web-developer/)** - Classic developer toolbar for inspecting CSS, forms, images, and responsive layouts."
+  }
+]
