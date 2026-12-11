@@ -2,7 +2,9 @@
 
 A curated, actively maintained list of awesome **free and open-source** extensions (add-ons) for **Mozilla Firefox**, **LibreWolf**, **Floorp**, **Zen Browser**, and other Gecko-based browsers.
 
-Also using Chrome or Edge? Check out our sister list: **[Awesome Chrome & Edge Extensions](https://github.com/crx8-com/awesome-chrome-extensions)** and browse **3,300+ extensions** on **[CRX8.com](https://crx8.com)**.
+Also using Chrome, Edge, or Safari? Check out our sister lists:
+- **[Awesome Chrome & Edge Extensions](https://github.com/crx8-com/awesome-chrome-extensions)** (powered by [CRX8.com](https://crx8.com))
+- **[Awesome Safari Extensions](https://github.com/crx8-com/awesome-safari-extensions)** (powered by [SafariExt.com](https://safariext.com))
 
 > **Developers:** Built a great Firefox add-on? [Open a Pull Request](CONTRIBUTING.md) to get listed here and indexed on CRX8.com!
 
