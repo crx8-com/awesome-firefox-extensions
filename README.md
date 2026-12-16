@@ -35,6 +35,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 - **[ClearURLs](https://addons.mozilla.org/firefox/addon/clearurls/)** - Automatically removes tracking elements from URLs to protect your privacy. ([Source](https://github.com/ClearURLs/Addon))
 - **[Consent-O-Matic](https://consentomatic.au.dk/)** - Automatically handles GDPR cookie consent popups based on your privacy preferences. ([Source](https://github.com/cavi-au/Consent-O-Matic))
 - **[Decentraleyes](https://decentraleyes.org/)** - Protects against tracking through centralized free CDNs by serving common libraries locally. ([Source](https://git.synz.io/Synzvato/decentraleyes))
+- **[Facebook Container](https://github.com/mozilla/contain-facebook)** - Official Mozilla add-on that isolates Facebook into its own container to limit cross-site tracking. ([Source](https://github.com/mozilla/contain-facebook))
 - **[Firefox Multi-Account Containers](https://addons.mozilla.org/firefox/addon/multi-account-containers/)** - Official Mozilla add-on to isolate cookies and sessions across color-coded container tabs. ([Source](https://github.com/mozilla/multi-account-containers))
 - **[KeePassXC-Browser](https://addons.mozilla.org/firefox/addon/keepassxc-browser/)** - Official browser integration for the open-source KeePassXC password manager. ([Source](https://github.com/keepassxreboot/keepassxc-browser))
 - **[Privacy Badger](https://privacybadger.org/)** - Automatically learns to block invisible trackers from EFF. ([Source](https://github.com/EFForg/privacybadger))

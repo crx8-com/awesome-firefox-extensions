@@ -1,10 +1,5 @@
 [
   {
-    "category": "Privacy & Security",
-    "name": "Facebook Container",
-    "line": "- **[Facebook Container](https://github.com/mozilla/contain-facebook)** - Official Mozilla add-on that isolates Facebook into its own container to limit cross-site tracking. ([Source](https://github.com/mozilla/contain-facebook))"
-  },
-  {
     "category": "Tabs & Sidebar",
     "name": "Auto Tab Discard",
     "line": "- **[Auto Tab Discard](https://github.com/rNeomy/auto-tab-discard)** - Reduces memory usage by automatically suspending inactive tabs using Firefox's native discard API. ([Source](https://github.com/rNeomy/auto-tab-discard))"
