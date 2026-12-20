@@ -69,6 +69,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 ## Reading & Translation
 
 - **[Immersive Translate](https://immersivetranslate.com/)** - Bilingual webpage, PDF, and video subtitle translator.
+- **[Inkline Translate](https://addons.mozilla.org/firefox/addon/inkline-translate/)** - Translates web pages side by side with the original text, shows dual subtitles on YouTube and Netflix, and translates selected text, PDFs, images and WhatsApp/Telegram web chats (freemium).
 - **[Read Aloud](https://github.com/ken107/read-aloud)** - Open-source text-to-speech add-on that reads webpage articles aloud in 40+ languages. ([Source](https://github.com/ken107/read-aloud))
 - **[RSSHub Radar](https://github.com/DIYgod/RSSHub-Radar)** - Automatically discovers RSS and RSSHub feeds on websites you visit. ([Source](https://github.com/DIYgod/RSSHub-Radar))
 - **[TWP - Translate Web Pages](https://github.com/FilipePS/Traduzir-paginas-web)** - Open-source full-page translator for Firefox using Google, Yandex, or Bing without leaving the tab. ([Source](https://github.com/FilipePS/Traduzir-paginas-web))
