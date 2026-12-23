@@ -43,6 +43,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 
 ## Tabs & Sidebar
 
+- **[Auto Tab Discard](https://github.com/rNeomy/auto-tab-discard)** - Reduces memory usage by automatically suspending inactive tabs using Firefox's native discard API. ([Source](https://github.com/rNeomy/auto-tab-discard))
 - **[Sidebery](https://addons.mozilla.org/firefox/addon/sidebery/)** - Powerful vertical tabs tree, bookmarks, and container manager in Firefox's native sidebar. ([Source](https://github.com/mbnuqw/sidebery))
 - **[Simple Tab Groups](https://addons.mozilla.org/firefox/addon/simple-tab-groups/)** - Create, modify, and quickly switch between organized groups of tabs. ([Source](https://github.com/Drive4ik/simple-tab-groups))
 - **[Tree Style Tab](https://addons.mozilla.org/firefox/addon/tree-style-tab/)** - Displays browser tabs as an expandable tree in the sidebar. ([Source](https://github.com/piroor/treestyletab))

@@ -1,10 +1,5 @@
 [
   {
-    "category": "Tabs & Sidebar",
-    "name": "Auto Tab Discard",
-    "line": "- **[Auto Tab Discard](https://github.com/rNeomy/auto-tab-discard)** - Reduces memory usage by automatically suspending inactive tabs using Firefox's native discard API. ([Source](https://github.com/rNeomy/auto-tab-discard))"
-  },
-  {
     "category": "Productivity & Navigation",
     "name": "Gesturefy",
     "line": "- **[Gesturefy](https://github.com/Robbendebiene/Gesturefy)** - Customizable mouse gesture extension built specifically for Firefox. ([Source](https://github.com/Robbendebiene/Gesturefy))"
