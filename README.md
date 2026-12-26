@@ -69,6 +69,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 
 ## Reading & Translation
 
+- **[AutoWebtoon](https://addons.mozilla.org/firefox/addon/autowebtoon/)** - Scrolls webtoons for you, stopping on each panel and waiting longer when there is more text; paid after a free trial.
 - **[Immersive Translate](https://immersivetranslate.com/)** - Bilingual webpage, PDF, and video subtitle translator.
 - **[Read Aloud](https://github.com/ken107/read-aloud)** - Open-source text-to-speech add-on that reads webpage articles aloud in 40+ languages. ([Source](https://github.com/ken107/read-aloud))
 - **[RSSHub Radar](https://github.com/DIYgod/RSSHub-Radar)** - Automatically discovers RSS and RSSHub feeds on websites you visit. ([Source](https://github.com/DIYgod/RSSHub-Radar))
