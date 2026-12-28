@@ -52,6 +52,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 
 - **[Dark Reader](https://addons.mozilla.org/firefox/addon/darkreader/)** - Open-source dark mode for every website with brightness, contrast, and per-site controls. ([Source](https://github.com/darkreader/darkreader))
 - **[Obsidian Web Clipper](https://obsidian.md/clipper)** - Official open-source web clipper to highlight and save articles as Markdown directly into Obsidian. ([Source](https://github.com/obsidianmd/obsidian-clipper))
+- **[Quiet Links](https://addons.mozilla.org/firefox/addon/quiet-links/)** - Independent extension, not connected with Google, that stops link preview pop-ups covering your cells in Google Sheets while Ctrl+click still opens the link. ([Source](https://github.com/traqx-factory/quiet-links))
 - **[Refined GitHub](https://github.com/refined-github/refined-github)** - Simplifies the GitHub interface and adds dozens of useful productivity features. ([Source](https://github.com/refined-github/refined-github))
 - **[SingleFile](https://addons.mozilla.org/firefox/addon/single-file/)** - Saves a complete web page (with images, CSS, and fonts) into a single self-contained HTML file. ([Source](https://github.com/gildas-lormeau/SingleFile))
 - **[Tridactyl](https://addons.mozilla.org/firefox/addon/tridactyl-vim/)** - Full-featured Vim-like keyboard navigation and command-line interface built specifically for Firefox. ([Source](https://github.com/tridactyl/tridactyl))
