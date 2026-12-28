@@ -50,6 +50,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 
 ## Productivity & Navigation
 
+- **[Board Export Converter](https://addons.mozilla.org/firefox/addon/board-export-converter/)** - Independent extension, not connected with Trello, that turns the JSON file you export from a Trello board into Excel or CSV on your computer. ([Source](https://github.com/traqx-factory/board-export-converter))
 - **[Dark Reader](https://addons.mozilla.org/firefox/addon/darkreader/)** - Open-source dark mode for every website with brightness, contrast, and per-site controls. ([Source](https://github.com/darkreader/darkreader))
 - **[Obsidian Web Clipper](https://obsidian.md/clipper)** - Official open-source web clipper to highlight and save articles as Markdown directly into Obsidian. ([Source](https://github.com/obsidianmd/obsidian-clipper))
 - **[Refined GitHub](https://github.com/refined-github/refined-github)** - Simplifies the GitHub interface and adds dozens of useful productivity features. ([Source](https://github.com/refined-github/refined-github))
