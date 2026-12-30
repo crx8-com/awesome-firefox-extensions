@@ -51,6 +51,7 @@ Also using Chrome, Edge, or Safari? Check out our sister lists:
 ## Productivity & Navigation
 
 - **[Dark Reader](https://addons.mozilla.org/firefox/addon/darkreader/)** - Open-source dark mode for every website with brightness, contrast, and per-site controls. ([Source](https://github.com/darkreader/darkreader))
+- **[Gesturefy](https://github.com/Robbendebiene/Gesturefy)** - Customizable mouse gesture extension built specifically for Firefox. ([Source](https://github.com/Robbendebiene/Gesturefy))
 - **[Obsidian Web Clipper](https://obsidian.md/clipper)** - Official open-source web clipper to highlight and save articles as Markdown directly into Obsidian. ([Source](https://github.com/obsidianmd/obsidian-clipper))
 - **[Refined GitHub](https://github.com/refined-github/refined-github)** - Simplifies the GitHub interface and adds dozens of useful productivity features. ([Source](https://github.com/refined-github/refined-github))
 - **[SingleFile](https://addons.mozilla.org/firefox/addon/single-file/)** - Saves a complete web page (with images, CSS, and fonts) into a single self-contained HTML file. ([Source](https://github.com/gildas-lormeau/SingleFile))

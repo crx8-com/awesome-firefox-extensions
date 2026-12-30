@@ -1,10 +1,5 @@
 [
   {
-    "category": "Productivity & Navigation",
-    "name": "Gesturefy",
-    "line": "- **[Gesturefy](https://github.com/Robbendebiene/Gesturefy)** - Customizable mouse gesture extension built specifically for Firefox. ([Source](https://github.com/Robbendebiene/Gesturefy))"
-  },
-  {
     "category": "Privacy & Security",
     "name": "Cookie AutoDelete",
     "line": "- **[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete)** - Automatically deletes unused cookies when tabs close while keeping whitelisted sites signed in. ([Source](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete))"
